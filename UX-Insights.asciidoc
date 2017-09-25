@@ -1,0 +1,23 @@
+On September 24th I sat in on a WebX session with Jo Elliot, the UX expert formally at Missouri Western now in Erie PA. I’ll forward her slides but I also took some notes on Q&A that are relevant to us:
+
+•Logic
+o	Keep it simple and fill in these blanks:    _________ can use ____________ to _______.
+o	An example, a Police Officer can use the 10-key Keyboard to type while driving. 
+o	Critique of Product Concept before testing: while there are some advantages to police typing on a simplified data entry devise, there are obvious problems (my interpretation). So both the efficacy and nature of the product are suspect.
+•Familiarity
+o	Understand how they do it now
+o	Develop app/product that builds on current practices
+•Find Users and Test and Take Notes
+o	Can use a scenario to position the product but not guide/educate
+o	How many? If two or more point to the same issue, there is a problem
+o	Who? Avoid family and friends as they will try to please you
+•Interface. Find one that can ramp up to avoid dead-end paths
+•Simplicity
+o	Find the “Happy Path” or Red Route. That is, focus on making sure the basics work
+o	Once basics are down, add bells and whistles
+•	Examples
+o	Amazon Happy Path:  Find, Put in Car, Pay
+Basic options TYPE SEARCH in Box, Use MENU, go to CATEGORIES 
+o	UBER. Basic requirements: Where you are, Order Pickup, Timing, Pricing (JRD perhaps destination as that might affect who is assigned; also, class of car service….)
+o	Craigslist.com Not pretty but functional
+o	LINGSCARS.com Top selling online car service in UK. Very “flashy” but actually simple to use
